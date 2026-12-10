@@ -1,1 +1,61 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KCiMgU2hvYmhpdCBEIFByYWphcGF0aQoKIyMjIEVudHJlcHJlbmV1ciDCtyBJbnZlc3RvciDCtyBCdWlsZGVyCgpbIVtUeXBpbmcgU1ZHXShodHRwczovL3JlYWRtZS10eXBpbmctc3ZnLmRlbW9sYWIuY29tP2ZvbnQ9RmlyYStDb2RlJndlaWdodD01MDAmc2l6ZT0yMCZwYXVzZT0xMDAwJmNvbG9yPUY3QjUwMCZjZW50ZXI9dHJ1ZSZ2Q2VudGVyPXRydWUmd2lkdGg9NTAwJmxpbmVzPVRlY2grRW50aHVzaWFzdDtFbnRyZXByZW5ldXIrJTI2K0ludmVzdG9yO0JTYytDb21wdXRlcitTY2llbmNlKyUyNitNYXRoZW1hdGljcztCdWlsZGluZytpbitLZW55YTtJcm9uK01hbitmYW4pXShodHRwczovL2dpdC5pby90eXBpbmctc3ZnKQoKPC9kaXY+CgotLS0KCiMjIEFib3V0CgotIPCfjpMgQlNjIGluIENvbXB1dGVyIFNjaWVuY2UgJiBNYXRoZW1hdGljcwotIPCfkrwgRW50cmVwcmVuZXVyIOKAlCB3aG9sZXNhbGUgYnVzaW5lc3MgaW4gS2VueWEKLSDwn5OIIEludmVzdG9yIGluIFVTIHN0b2NrcyDigJQgdGVjaCwgZW5lcmd5LCBBSQotIOKame+4jyBCaWcgdGVjaCBlbnRodXNpYXN0IOKAlCBJIGxpa2UgdGhpbmdzIGF1dG9tYXRlZCwgc2ltcGxlIGFuZCBlbGVnYW50Ci0g8J+muCBJcm9uIE1hbiBmYW4sIHdpdGggYSBxdWlldCByZXNwZWN0IGZvciBEb2N0b3IgRG9vbQoKIyMgVGVjaCBTdGFjawoKPHAgYWxpZ249ImNlbnRlciI+CiAgPGEgaHJlZj0iaHR0cHM6Ly9za2lsbGljb25zLmRldiI+CiAgICA8aW1nIHNyYz0iaHR0cHM6Ly9za2lsbGljb25zLmRldi9pY29ucz9pPWphdmEsc3ByaW5nLHJlYWN0LHRzLGpzLHN1cGFiYXNlLHBvc3RncmVzLGdpdCZ0aGVtZT1kYXJrIiBhbHQ9IlRlY2ggc3RhY2siIC8+CiAgPC9hPgo8L3A+CgojIyBXaGF0IEknbSBCdWlsZGluZwoKLSBbKipTY2hvb2xFbGVjdGlvbioqXShodHRwczovL2dpdGh1Yi5jb20vU2hvYmhpdERQL1NjaG9vbEVsZWN0aW9uKSDigJQgYW4gb25saW5lIGVsZWN0aW9uIHN5c3RlbSBmb3IgYSBLZW55YSBwcmltYXJ5IHNjaG9vbCAoR3JhZGVzIDTigJM5KTogYXBwbGljYXRpb25zLCB2b3RpbmcsIHJlc3VsdHMgYW5kIHByb21vdGlvbi4gUmVhY3QsIFR5cGVTY3JpcHQsIFN1cGFiYXNlLgotIFsqKkh1ZGRsZS1VcC1CYWNrZW5kKipdKGh0dHBzOi8vZ2l0aHViLmNvbS9TaG9iaGl0RFAvSHVkZGxlLVVwLUJhY2tlbmQpIOKAlCB0aGUgYmFja2VuZCBvZiBhIGdhbWUuIEphdmEsIFNwcmluZyBCb290LgoKIyMgR2l0SHViIFN0YXRzCgo8cCBhbGlnbj0iY2VudGVyIj4KICA8aW1nIHNyYz0iaHR0cHM6Ly9naXRodWItcmVhZG1lLXN0YXRzLnZlcmNlbC5hcHAvYXBpP3VzZXJuYW1lPVNob2JoaXREUCZzaG93X2ljb25zPXRydWUmdGhlbWU9ZGFyayZ0aXRsZV9jb2xvcj1GN0I1MDAmaWNvbl9jb2xvcj1FNjI0MjkmdGV4dF9jb2xvcj1FNkU2RTYmYmdfY29sb3I9MEQxMTE3JmhpZGVfYm9yZGVyPXRydWUiIGFsdD0iR2l0SHViIHN0YXRzIiAvPgogIDxpbWcgc3JjPSJodHRwczovL2dpdGh1Yi1yZWFkbWUtc3RhdHMudmVyY2VsLmFwcC9hcGkvdG9wLWxhbmdzLz91c2VybmFtZT1TaG9iaGl0RFAmbGF5b3V0PWNvbXBhY3QmdGhlbWU9ZGFyayZ0aXRsZV9jb2xvcj1GN0I1MDAmdGV4dF9jb2xvcj1FNkU2RTYmYmdfY29sb3I9MEQxMTE3JmhpZGVfYm9yZGVyPXRydWUiIGFsdD0iVG9wIGxhbmd1YWdlcyIgLz4KPC9wPgoKPHAgYWxpZ249ImNlbnRlciI+CiAgPGltZyBzcmM9Imh0dHBzOi8vc3RyZWFrLXN0YXRzLmRlbW9sYWIuY29tP3VzZXI9U2hvYmhpdERQJnRoZW1lPWRhcmsmYmFja2dyb3VuZD0wRDExMTcmcmluZz1GN0I1MDAmZmlyZT1FNjI0MjkmY3VyclN0cmVha0xhYmVsPUY3QjUwMCIgYWx0PSJHaXRIdWIgc3RyZWFrIiAvPgo8L3A+CgojIyBDb250cmlidXRpb25zCgo8cCBhbGlnbj0iY2VudGVyIj4KICA8cGljdHVyZT4KICAgIDxzb3VyY2UgbWVkaWE9IihwcmVmZXJzLWNvbG9yLXNjaGVtZTogZGFyaykiIHNyY3NldD0iaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL1Nob2JoaXREUC9TaG9iaGl0RFAvb3V0cHV0L2dpdGh1Yi1jb250cmlidXRpb24tZ3JpZC1zbmFrZS1kYXJrLnN2ZyIgLz4KICAgIDxzb3VyY2UgbWVkaWE9IihwcmVmZXJzLWNvbG9yLXNjaGVtZTogbGlnaHQpIiBzcmNzZXQ9Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9TaG9iaGl0RFAvU2hvYmhpdERQL291dHB1dC9naXRodWItY29udHJpYnV0aW9uLWdyaWQtc25ha2Uuc3ZnIiAvPgogICAgPGltZyBhbHQ9IkNvbnRyaWJ1dGlvbiBzbmFrZSIgc3JjPSJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vU2hvYmhpdERQL1Nob2JoaXREUC9vdXRwdXQvZ2l0aHViLWNvbnRyaWJ1dGlvbi1ncmlkLXNuYWtlLnN2ZyIgLz4KICA8L3BpY3R1cmU+CjwvcD4KCi0tLQoKPHAgYWxpZ249ImNlbnRlciI+CiAgPGltZyBzcmM9Imh0dHBzOi8va29tYXJldi5jb20vZ2hwdmMvP3VzZXJuYW1lPVNob2JoaXREUCZjb2xvcj1GN0I1MDAmc3R5bGU9ZmxhdCIgYWx0PSJQcm9maWxlIHZpZXdzIiAvPgo8L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj48aT4iSSBhbSBJcm9uIE1hbi4iPC9pPjwvcD4K
+<div align="center">
+
+# Shobhit D Prajapati
+
+### Entrepreneur · Investor · Builder
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F7B500&center=true&vCenter=true&width=500&lines=Tech+Enthusiast;Entrepreneur+%26+Investor;BSc+Computer+Science+%26+Mathematics;Building+in+Kenya;Iron+Man+fan)](https://git.io/typing-svg)
+
+</div>
+
+---
+
+## About
+
+- 🎓 BSc in Computer Science & Mathematics
+- 💼 Entrepreneur — wholesale business in Kenya
+- 📈 Investor in US stocks — tech, energy, AI
+- ⚙️ Big tech enthusiast — I like things automated, simple and elegant
+- 🦸 Iron Man fan, with a quiet respect for Doctor Doom
+
+## Tech Stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,supabase,postgres,git&theme=dark" alt="Tech stack" />
+  </a>
+</p>
+
+## What I'm Building
+
+- [**SchoolElection**](https://github.com/ShobhitDP/SchoolElection) — an online election system for a Kenya primary school (Grades 4–9): applications, voting, results and promotion. React, TypeScript, Supabase.
+- [**Huddle-Up-Backend**](https://github.com/ShobhitDP/Huddle-Up-Backend) — the backend of a game. Java, Spring Boot.
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ShobhitDP&show_icons=true&theme=dark&title_color=F7B500&icon_color=E62429&text_color=E6E6E6&bg_color=0D1117&hide_border=true" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShobhitDP&layout=compact&theme=dark&title_color=F7B500&text_color=E6E6E6&bg_color=0D1117&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ShobhitDP&theme=dark&background=0D1117&ring=F7B500&fire=E62429&currStreakLabel=F7B500" alt="GitHub streak" />
+</p>
+
+## Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShobhitDP/ShobhitDP/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ShobhitDP/ShobhitDP/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/ShobhitDP/ShobhitDP/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ShobhitDP&color=F7B500&style=flat" alt="Profile views" />
+</p>
+
+<p align="center"><i>"I am Iron Man."</i></p>
