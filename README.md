@@ -22,21 +22,17 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,supabase,postgres,git&theme=dark" alt="Tech stack" />
+    <img src="https://skillicons.dev/icons?i=java,spring,react,ts,postgres,git&theme=dark" alt="Tech stack" />
   </a>
 </p>
 
 ## What I'm Building
 
-- [**SchoolElection**](https://github.com/ShobhitDP/SchoolElection) — an online election system for a Kenya primary school (Grades 4–9): applications, voting, results and promotion. React, TypeScript, Supabase.
+- **Transport Management** *(in progress)* — a transport management system for tea and return-load operations: round trips, fuel tracking with VAT, invoices, expenses and profit summaries, with company-configurable branding. Java, Spring Boot, Hibernate, PostgreSQL, React, TypeScript.
+- **School Election System** — an online election system for a Kenya primary school (Grades 4–9): applications, PIN-based voting, results and promotion, built for schools where email is rare. React, TypeScript, Supabase. *(Private repository — public showcase coming soon.)*
 - [**Huddle-Up-Backend**](https://github.com/ShobhitDP/Huddle-Up-Backend) — the backend of a game. Java, Spring Boot.
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ShobhitDP&show_icons=true&theme=dark&title_color=F7B500&icon_color=E62429&text_color=E6E6E6&bg_color=0D1117&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShobhitDP&layout=compact&theme=dark&title_color=F7B500&text_color=E6E6E6&bg_color=0D1117&hide_border=true" alt="Top languages" />
-</p>
+## GitHub Streak
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ShobhitDP&theme=dark&background=0D1117&ring=F7B500&fire=E62429&currStreakLabel=F7B500" alt="GitHub streak" />
